@@ -1,0 +1,4 @@
+GET / HTTP/1.1
+Host: www.json.org
+User-Agent: TELNET-Test/1.0
+Connection: close
